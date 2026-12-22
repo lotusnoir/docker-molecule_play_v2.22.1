@@ -1,4 +1,4 @@
-# Runner to try the latest ansible-core version
+# Default runner: latest ansible-core version (Python 3.9 or newer on the targets)
 FROM python:3.13-slim-trixie
 LABEL maintainer="lotusnoir"
 
